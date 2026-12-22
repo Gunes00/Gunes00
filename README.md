@@ -1,23 +1,27 @@
-![Github Badge](https://komarev.com/ghpvc/?username=Gunes00&color=blueviolet)
-[![Instagram Badge](https://img.shields.io/badge/-Instagram-C13584?style=flat-quare&labelColor=C13584&logo=instagram&logoColor=white&link=link)](https://instagram.com/n_orion_)
-[![Twitter Badge](https://img.shields.io/badge/-Twitter-1d9bf0?style=flat-quare&labelColor=1d9bf0&logo=twitter&logoColor=white&link=link)](https://twitter.com/gunes_032)
-[![LinkedIn Badge](https://img.shields.io/badge/-LinkedIn-0a66c2?style=flat-quare&labelColor=0a66c2&logo=linkedin&logoColor=white&link=link)](https://www.linkedin.com/in/taylan-mert-doğan-20ab4225a/)
-[![Github Badge](https://img.shields.io/badge/-Github-000000?style=flat-quare&labelColor=000000&logo=github&logoColor=white&link=link)](https://github.com/Gunes00)
-```yaml
-name: Taylan Mert (Güneş) DOĞAN
-located_in: Gebze, KOCAELİ
-current_job: Software Developer
-interests:
-  [
-    "Web Development",
-    "Mobile Development",
-    "Server Systems",
-    "Cyber Security"
-  ]
-```
-## GitHub Stats
-![Gunes00's GitHub stats](https://github-readme-stats.vercel.app/api?username=Gunes00&show_icons=true&theme=synthwave) &nbsp;&nbsp;[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Gunes00&layout=compact&theme=synthwave)](https://github.com/Gunes00)
-## Languages
-![Langs](https://skillicons.dev/icons?i=c,html,css,php,nodejs,react,mongo,nextjs,prisma,,")
-## Technologies
-![Techs](https://skillicons.dev/icons?i=vscode,git,vim,bash,mysql,wordpress,ps,")
+### Hi, I'm Taylan Mert (Güneş) 👋
+
+Co-founder & software developer at **[Eksand](https://eksand.com)**. I build mobile games, web platforms and the servers they run on — from first commit to App Store and Google Play.
+
+- 🎮 Shipped **5 mobile games** to App Store & Google Play (Nov–Dec 2026)
+- 💜 Favourite stack: **C# / .NET** · also TypeScript, Node.js, React/Next.js, Python
+- 🛠️ Linux servers, Nginx, CI/CD, self-hosted infrastructure, DevSecOps
+- 🤖 AI-assisted development: multi-agent workflows with Claude Code and MCP
+- 🎓 École 42 (since Oct 2022)
+
+#### Live games
+
+| Game | Genre | Stores |
+|---|---|---|
+| Sweet Belt: Bakery Sort Puzzle | Sort puzzle | [App Store](https://apps.apple.com/app/id6833282987) · [Google Play](https://play.google.com/store/apps/details?id=com.eksand.sweetbelt) |
+| Lemoney: Idle Lemonade Tycoon | Idle tycoon | [App Store](https://apps.apple.com/app/id6838022471) · [Google Play](https://play.google.com/store/apps/details?id=com.eksand.lemoney) |
+| Synthgrid: Block Puzzle | Block puzzle | [App Store](https://apps.apple.com/app/id6834964484) · [Google Play](https://play.google.com/store/apps/details?id=com.eksand.synthgrid) |
+| Buildera: Idle Village Builder | Idle builder | [App Store](https://apps.apple.com/app/id6849772854) · [Google Play](https://play.google.com/store/apps/details?id=com.eksand.buildera) |
+| Bonkai: Samurai Ball Duels | Arcade duel | [App Store](https://apps.apple.com/app/id6849778227) · [Google Play](https://play.google.com/store/apps/details?id=com.eksand.bonkai) |
+
+#### Tech
+
+![Tech](https://skillicons.dev/icons?i=cs,dotnet,ts,js,nodejs,react,nextjs,python,c,postgres,linux,nginx,bash,git,cloudflare)
+
+#### Contact
+
+[LinkedIn](https://www.linkedin.com/in/taylan-mert-do%C4%9Fan-20ab4225a/) · [gunesz.com](https://gunesz.com) · dogantaylanmert@eksand.com
